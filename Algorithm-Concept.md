@@ -8,7 +8,7 @@ MapCurve is a algorithm for checking similarity between two maps. MapCurve algor
 
 <div align="center">
 <img src="https://latex.codecogs.com/svg.latex?GOF_{Mapcurves}=\sum{\frac{C}{C+A}\times\frac{C}{C+B}}"/>
-![image](uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png)
+<img src="uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png" />
 </div>
 
 ## Squential
