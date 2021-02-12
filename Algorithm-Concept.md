@@ -16,7 +16,7 @@ MapCurve is a algorithm for checking similarity between two maps. MapCurve algor
 Squential Method will checking the features in layer within each bounding box (bb) features.
 
 <div align="center">
-![image](uploads/f9e09081a97f5ea91bea66e8fb0c3272/image.png)
+<img src="uploads/f9e09081a97f5ea91bea66e8fb0c3272/image.png">
 </div>
 
 ## Nearest Neighbor
@@ -24,7 +24,7 @@ Squential Method will checking the features in layer within each bounding box (b
 Nearest Neighbour Method will checking the features in layer within determined box. Box will constructed in a radius. Radius is determined by user.
 
 <div align="center">
-![image](uploads/d6d582d10f4e7c4832191dd9cd4eaccb/image.png)
+<img src="uploads/d6d582d10f4e7c4832191dd9cd4eaccb/image.png">
 </div>
 
 The geometry feature will translated to the center of neighbor before calculating the similarity score.

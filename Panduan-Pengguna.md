@@ -11,33 +11,33 @@ Berikut langkah-langkah untuk menginstal plugin di QGIS
 3. Klik Menu *Plugins* pada menu bar
 
 <div align="center">
-![image](uploads/db49312a38f98846a2783260826384e2/image.png)
+<img src="uploads/db49312a38f98846a2783260826384e2/image.png"/>
 </div>
 
 4. Klik menu *Manage and Install Plugins...*
 
 <div align="center">
-![image](uploads/91f6e0928694e806a3c1e1c6585a3296/image.png)
+<img src="uploads/91f6e0928694e806a3c1e1c6585a3296/image.png)"/>
 </div>
 
 5. Pilih dan klik *Install from Zip section*
 
 <div align="center">
-![image](uploads/18c153a368b85ff528c953b41c6a40a7/image.png)
+<img src="uploads/18c153a368b85ff528c953b41c6a40a7/image.png"/>
 </div>
 
-6. Klik tombol ![image](uploads/7bbdff1818aa2193bc9d46cda71f3d6e/image.png)
+6. Klik tombol <img src="uploads/7bbdff1818aa2193bc9d46cda71f3d6e/image.png"/>
 7. Cari fail instalasi plugin pada step pertama.
 8. Klik tombol *Install Plugin*
 
 <div align="center">
-![image](uploads/7ec6af98405d8004e370ff0aa862d36a/image.png)
+<img src="uploads/7ec6af98405d8004e370ff0aa862d36a/image.png"/>
 </div>
 
 9. Pindah pada *Installed Section* dengan mengkliknya lalu mencentang kotak yang berada disebelah kiri *Calculate Similarity Map*
 
 <div align="center">
-![image](uploads/1851181da2b6047918829b6b938b73f7/image.png)
+<img src="uploads/1851181da2b6047918829b6b938b73f7/image.png"/>
 </div>
 
 10. **Plugin siap digunakan !!!**
@@ -47,31 +47,31 @@ Berikut langkah-langkah untuk menginstal plugin di QGIS
 Plugin ini akan berada pada *menu bar* *Vector > Calculate Similarity Map > Check Similarity*
 
 <div align="center">
-![image](uploads/718c5c233c699148346fbfca67e93293/image.png)
+<img src="uploads/718c5c233c699148346fbfca67e93293/image.png"/>
 </div>
 
 Anda dapat menggunakan fail yang berada pada tautan ini [sample.zip](https://git.stis.ac.id/pandu1881/similarity-plugin/-/raw/master/sample.zip) untuk mencobanya. Anda dapat memilih layer pada *combo box* *Select Layer 2* dan *combo box* *Select Layer 2* pada *input section*. Metode untuk pemeriksaan dapat dipilih pada *combo box* *method*. Jika anda memilih *Wilkerstat Method*, katak berlabel *Merge Center* akan aktif. Jika hal tersebut tercentang, proses kalkulasi akan menggeser geometri ke tengah geometri yang sesuai.
 
 <div align="center">
-![InputSection](uploads/3469def04e15cc35cfa2d4b5c3b38ef5/InputSection.png)
+<img src="uploads/3469def04e15cc35cfa2d4b5c3b38ef5/InputSection.png"/>
 </div>
 
 Anda dapat mengedit ambang batas pada menu *Treshold*, radius pergeseran peta pada menu *KNN Radius* (if you useing NN Method), nama attribut skor yang didapat pada tabel attribut dan nama belakang dari *layer* hasil pemeriksaan. Harap isikan *Treshold* dalam **persentil**.
 
 <div align="center">
-![OutputSection](uploads/0b4225586e36a12628e329b92e5b1ab8/OutputSection.png)
+<img src="uploads/0b4225586e36a12628e329b92e5b1ab8/OutputSection.png"/>
 </div>
 
-Setelah anda mengisikan semua opsi, anda dapat melakukan klik tombol **Calculate** ![image](uploads/8809206cb30f46d730020bcfb1a934ba/image.png). Setelah pemeriksaan selesai, anda dapat menyimpan dengan mengklik tombol **Save** ![image](uploads/4fae88aaf29832a2d42f6fe9d1ea3d90/image.png) untuk menyimpannya pada *QGIS Project*.
+Setelah anda mengisikan semua opsi, anda dapat melakukan klik tombol **Calculate** <img src="uploads/8809206cb30f46d730020bcfb1a934ba/image.png"/>. Setelah pemeriksaan selesai, anda dapat menyimpan dengan mengklik tombol **Save** <img src="uploads/4fae88aaf29832a2d42f6fe9d1ea3d90/image.png"/> untuk menyimpannya pada *QGIS Project*.
 
 <div align="center">
-![ExcecutionSection](uploads/7d11bd599f79bd00c3a0bdcbafa6d46e/ExcecutionSection.png)
+<img src="uploads/7d11bd599f79bd00c3a0bdcbafa6d46e/ExcecutionSection.png"/>
 </div>
 
 Setelah pemeriksaan selesai, anda dapat melihat hasilnya pada *preview section* juga sebelum menyimpan hasilnya di *QGIS project*.
 
 <div align="center">
-![PreviewSection](uploads/d82c3df65bb9d4937d450407167716b5/PreviewSection.png)
+<img src="uploads/d82c3df65bb9d4937d450407167716b5/PreviewSection.png"/>
 </div>
 
 

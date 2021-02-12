@@ -20,7 +20,7 @@ This plugin is used for checking similarity between two maps with Mapcurves ( Ha
 
 <div align="center">
 <img src="https://latex.codecogs.com/svg.latex?GOF_{Mapcurves}=\sum{\frac{C}{C+A}\times\frac{C}{C+B}}"/>
-![image](https://git.stis.ac.id/pandu1881/similarity-plugin/-/wikis/uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png)
+<img src="uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png" />
 </div>
 
 Here some documentation in English:

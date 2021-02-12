@@ -6,7 +6,7 @@ Algoritma *MapCurve* digunakan untuk memeriksa kesamaan peta pata dua peta yang 
 
 <div align="center">
 <img src="https://latex.codecogs.com/svg.latex?GOF_{Mapcurves}=\sum{\frac{C}{C+A}\times\frac{C}{C+B}}"/>
-![image](uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png)
+<img src="(uploads/79e0483a7fa9a4ce311b13898bb876fa/image.png"/>
 </div>
 
 ## Squential
@@ -14,7 +14,7 @@ Algoritma *MapCurve* digunakan untuk memeriksa kesamaan peta pata dua peta yang 
 Metode Squential akan mengecek semua fitur di layer yang berada di dalam *bounding box* geometri tiap fitur tersebut.
 
 <div align="center">
-![image](uploads/f9e09081a97f5ea91bea66e8fb0c3272/image.png)
+<img src="uploads/f9e09081a97f5ea91bea66e8fb0c3272/image.png"/>
 </div>
 
 ## Nearest Neighbor
@@ -22,7 +22,7 @@ Metode Squential akan mengecek semua fitur di layer yang berada di dalam *boundi
 Metode Nearest Neighbour akan mengecek fitur-fitur pada layer dengan kotak yang ditentukan. Kotak akan dibuat dalam radius yang ditentukan sendiri oleh pengguna.
 
 <div align="center">
-![image](uploads/d6d582d10f4e7c4832191dd9cd4eaccb/image.png)
+<img src="uploads/d6d582d10f4e7c4832191dd9cd4eaccb/image.png"/>
 </div>
 
 Geometri yang akan diperiksa akan digeser ke titik tengah pasangannya sebelum menghitung skor kesamaannya.
