@@ -9,6 +9,8 @@ Plugin ini dibuat untuk memeriksa kesamaan peta dengan metode GOF Mapcurves (Har
 <img src="https://latex.codecogs.com/svg.latex?GOF_{Mapcurves}=\sum{\frac{C}{C+A}\times\frac{C}{C+B}}"/>
 </div>
 
+
+
 Berikut beberapa dokumentasi dalam bahasa Indonesia:
 
    1.  [Panduan Pengguna](Panduan-Pengguna)
@@ -25,6 +27,8 @@ This plugin is used for checking similarity between two maps with Mapcurves ( Ha
 <div align="center">
 <img src="https://latex.codecogs.com/svg.latex?GOF_{Mapcurves}=\sum{\frac{C}{C+A}\times\frac{C}{C+B}}"/>
 </div>
+
+
 
 Here some documentation in English:
 
