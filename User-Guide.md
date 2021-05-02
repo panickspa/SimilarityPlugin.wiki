@@ -94,7 +94,9 @@ This plugin is open source. You can edit and distribute it freely but cite this 
 
 ```
 
-Here some command for integrating terminal with PyQGIS and OSGeoW in Visual Studio Code
+or you can configure with Anaconda. (Install QGIS in Anaconda first)
+
+Here some command for integrating terminal with PyQGIS and OSGeoW in Visual Studio Code. 
 
 ```
 
