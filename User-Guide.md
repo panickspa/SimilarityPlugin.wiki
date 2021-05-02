@@ -6,7 +6,7 @@ Minimum requirement
 
 Here some steps for installing QGIS
 
- 1. Download this link [plugin.zip](https://github.com/panickspa/SimilarityPlugin/blob/main/plugin.zip)
+ 1. Download this link [main.zip](https://github.com/panickspa/SimilarityPlugin/archive/refs/heads/main.zip)
  2. Open your QGIS
  3. Click *Plugins* menu on Menu Bar
 
