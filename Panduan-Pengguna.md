@@ -6,7 +6,7 @@ Batas minimum sistem
 
 Berikut langkah-langkah untuk menginstal plugin di QGIS
 
-1. Unduh fail pada link berikut [plugin.zip](https://git.stis.ac.id/pandu1881/similarity-plugin/-/raw/master/plugin.zip) pada sebuah <i>directory</i>
+1. Unduh fail pada link berikut [main.zip](https://github.com/panickspa/SimilarityPlugin/archive/refs/heads/main.zip) pada sebuah <i>directory</i>
 2. Buka aplikasi QGIS
 3. Klik Menu *Plugins* pada menu bar
 
