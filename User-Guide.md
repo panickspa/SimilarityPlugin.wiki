@@ -72,7 +72,7 @@ After you input all option, you can click calculation button. After calculation 
 After calculation excecuted you can preview the result in preview section also before save the result into project.
 
 <div align="center">
-![PreviewSection](uploads/d82c3df65bb9d4937d450407167716b5/PreviewSection.png)
+<img src="uploads/d82c3df65bb9d4937d450407167716b5/PreviewSection.png"/>
 </div>
 
 ## How to build from source
