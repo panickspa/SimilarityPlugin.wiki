@@ -74,6 +74,27 @@ Setelah pemeriksaan selesai, anda dapat melihat hasilnya pada *preview section* 
 <img src="uploads/d82c3df65bb9d4937d450407167716b5/PreviewSection.png"/>
 </div>
 
+### Cara Penggunaan Modul Raster
+
+Similarity Plugin mendukung penghitungan *Mapcurves Similarity* (Goodness-of-Fit) secara langsung pada dataset **Raster**. Ini memungkinkan perbandingan antar sel (cell-by-cell) pada layer raster yang bersifat kontinu maupun kategorikal.
+
+1. **Pilih Layer Input**
+   Pada bagian Input, pilih raster pertama pada "Layer 1" dan raster kedua pada "Layer 2". 
+
+2. **Pilih Metode (Algorithm)**
+   Pada menu dropdown Algorithm, pilih **Raster**.
+
+3. **Atur Parameter**
+   - **Threshold (Toleransi)**: Untuk data raster kontinu, ini menentukan toleransi pencocokan *fuzzy*. Dua nilai piksel dianggap "cocok" jika selisih absolut keduanya kurang dari atau sama dengan toleransi ini. Untuk pencocokan eksak (contoh: data kategorikal), isi dengan nilai 0.
+   - **Metode Resampling (Resampling Method)**: Jika dua raster memiliki ukuran piksel yang berbeda, plugin akan otomatis menyelaraskannya (*resampling*). Anda dapat memilih antara *Nearest*, *Bilinear*, dan *Cubic*.
+
+4. **Fitur Lanjutan**
+   - **Pemrosesan Berbasis Blok (Block-Based Reading)**: Modul raster memproses dataset besar secara efisien dalam potongan blok untuk mencegah penggunaan memori komputer yang berlebihan.
+   - **Penanganan NODATA**: Piksel yang merupakan NODATA pada salah satu raster akan diabaikan secara otomatis.
+   - **Mode Multi-band / RGB**: Saat membandingkan raster multi-band, plugin menghitung skor GOF keseluruhan yang mencakup seluruh band.
+
+5. **Eksekusi & Hasil**
+   Klik tombol **Calculate** untuk memulai proses. Setelah selesai, skor **GOF (Goodness-of-Fit)** keseluruhan akan ditampilkan pada panel *Preview*, dan hasil secara mendetail per-band akan tersedia pada tabel hasil. Anda juga dapat menyimpannya ke fail CSV dengan tombol **Save CSV**.
 
 ## Instalasi plugin dari kode sumber
 
